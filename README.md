@@ -5,4 +5,4 @@ O usuário pode gerar um histograma da quilometragem e um gráfico de dispersão
 
 Ferramentas: Python, pandas, plotly-express, Streamlit e Render.
 
-App online: https://SEU-APP.onrender.com
+App online: https://vehicles-app-bbts.onrender.com
